@@ -1,12 +1,18 @@
+[PHPUnit]: https://phpunit.de/ "PHP Testing Framework"
+
 Unit-Tests
 ==========
 
-Before
-------
+install [PHPUnit]
+-----------------
 
-	cd /var/www/after
-	
+	sudo apt-get install phpunit
 
-Run all tests
--------------
-	phpunit --exclude-group ignore --bootstrap public/src/core/misc/autoloader.php public/tests
+run tests
+---------
+
+| option       | command                  |
+|--------------|--------------------------|
+| all          | `./after test`           |
+| only public  | `./after test --public`  |
+| only private | `./after test --private` |

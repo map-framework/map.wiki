@@ -15,4 +15,4 @@ Framework
 
 	cd /var/www
 	git clone https://github.com/mpiontkowski/map.git
-	./map/map install # not implemented ([#2](/mpiontkowski/map/issues/2))
+	./map/map install # not implemented (#2)

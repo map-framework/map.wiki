@@ -13,6 +13,6 @@ run tests
 
 | option       | command                  |
 |--------------|--------------------------|
-| all          | `./after test`           |
-| only public  | `./after test --public`  |
-| only private | `./after test --private` |
+| all          | `./map test`           |
+| only public  | `./map test --public`  |
+| only private | `./map test --private` |

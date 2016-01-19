@@ -10,4 +10,6 @@ Tabs
 Unit-Tests
 ----------
 
-	methodName_stateUnderTest_expectedBehavior()
+### Method-Name-Convention
+
+	testMethodName_expect()

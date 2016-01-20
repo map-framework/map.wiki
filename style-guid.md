@@ -1,8 +1,10 @@
 Style-Guid
 ==========
 
-Tabs
-----
+General
+-------
 
-- size: `2`
-- to spaces: `FALSE`
+| property      | value   |
+|---------------|---------|
+| tab-size      | `2`     |
+| tab-to-spaces | `FALSE` |

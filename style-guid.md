@@ -13,4 +13,4 @@ Unit-Tests
 ### Method-Name-Convention
 
 	testMethodName_key()
-	# key = ( constant-ID || returns || param_returns )
+	# key = ( constant-ID || returns || param || param_returns )

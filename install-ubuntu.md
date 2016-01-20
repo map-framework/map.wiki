@@ -7,7 +7,7 @@ Dependencies
 	sudo apt-get install apache2
 	sudo apt-get install php5
 
-	# only for development
+	# only dev
 	sudo apt-get install phpunit	
 
 Framework

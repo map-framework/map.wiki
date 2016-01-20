@@ -4,7 +4,7 @@ Style-Guid
 General
 -------
 
-| property      | value   |
+| Property:     | Value:  |
 |---------------|---------|
 | tab-size      | `2`     |
 | tab-to-spaces | `FALSE` |

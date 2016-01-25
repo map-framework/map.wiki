@@ -22,7 +22,7 @@ Defaults:
 
 | Variable  | Default-Value |
 |-----------|---------------|
-| `{mode}`  | `'side'`      |
+| `{mode}`  | `'site'`      |
 | `{area}`  | `'base'`      |
 | `{page}`  | `'home'`      |
 | `{input}` | `[ ]`         |

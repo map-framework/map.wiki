@@ -6,8 +6,8 @@ General:
 
 	http://example.org/{mode}/{area}/{page}/{input}...
 
-Alias:
-------
+Create Alias:
+-------------
 
 	[alias]
 	host[raw.domain.de][mode] = 'text'
@@ -16,19 +16,6 @@ Alias:
 	mode[st]                  = 'style'
 	area[awpr]                = 'awesome-project'
 	page[404]                 = 'error404'
-
-#### Request / Calls:
-
-| Request-URL                                 | MODE         | AREA      | PAGE      | INPUT                |
-|---------------------------------------------|--------------|-----------|-----------|----------------------|
-| `'http://exam.ple/'`                        | `DEFAULT`    | `DEFAULT` | `DEFAULT` | `[ ]`                |
-| `'http://exam.ple/side'`                    | `'side'`     | `DEFAULT` | `DEFAULT` | `[ ]`                |
-| `'http://exam.ple/side/admin'`              | `'side'`     | `'admin'` | `DEFAULT` | `[ ]`                |
-| `'http://exam.ple/side/admin/login'`        | `'side'`     | `'admin'` | `'login'` | `[ ]`                |
-| `'http://exam.ple/side/admin/login/failed'` | `'side'`     | `'admin'` | `'login'` | `[ 'failed' ]`       |
-| `'http://exam.ple/admin'`                   | `DEFAULT`    | `'admin'` | `DEFAULT` | `[ ]`                |
-| `'http://exam.ple/login'`                   | `DEFAULT`    | `DEFAULT` | `'login'` | `[ ]`                |
-| `'http://exam.ple/login/failed/db'`         | `DEFAULT`    | `DEFAULT` | `'login'` | `[ 'failed', 'db' ]` |
 
 Defaults:
 ---------

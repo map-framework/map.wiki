@@ -53,7 +53,7 @@ How to create your first page __home__ in area __base__.
 
 3. you can open the page with each of this URLs:
 
-	- <http://example.org/>
-	- <http://example.org/home>
-	- <http://example.org/base/home>
-	- <http://example.org/site/base/home>
+	- `http://example.org/`
+	- `http://example.org/home`
+	- `http://example.org/base/home`
+	- `http://example.org/site/base/home`

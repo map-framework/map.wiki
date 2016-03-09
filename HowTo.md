@@ -51,7 +51,7 @@ How to create your first page __home__ in area __base__.
 
 		</xsl:stylesheet>
 
-3. open the page with one of this URL's:
+3. you can open the page with each of this URLs:
 
 	- <http://example.org/>
 	- <http://example.org/home>

@@ -4,7 +4,7 @@ HowTo: Site-Mode
 Create Page
 -----------
 
-How to create your first page __home__ in area __base__.
+How to create your first page __home__ in the area __base__.
 
 1. create Class (PHP): `private/src/area/base/logic/site/HomePage.class.php`
 

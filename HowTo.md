@@ -1,3 +1,29 @@
+HowTo: Mode
+===========
+
+Error-Page
+----------
+
+How to _pipe_ to URL, if request failed.
+
+1. you can add the following lines to `private/web.ini`
+
+		[mode]
+		; HTML
+		site[err403-pipe]      = '/forbidden'
+		site[err404-pipe]      = '/notFound'
+		; CSS
+		style[err404-pipe]     = '/notFound'
+		; JavaScript
+		script[err404-pipe]    = '/notFound'
+		; PNG
+		graphic[err404-pipe]   = '/notFound'
+		; JPEG
+		photo[err404-pipe]     = '/notFound'
+		; GIF
+		animation[err404-pipe] = '/notFound'
+
+
 HowTo: Site-Mode
 ================
 

@@ -37,9 +37,9 @@ How to create your first page __home__ in the area __base__.
 		<?php
 		namespace area\base\logic\site;
 
-		use extension\AbstractPage;
+		use extension\AbstractSitePage;
 
-		final class HomePage extends AbstractPage {
+		final class HomePage extends AbstractSitePage {
 
 			/**
 			* @return bool

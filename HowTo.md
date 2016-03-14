@@ -1,6 +1,7 @@
 [MAP-Url]:      "#"
 [Config-Files]: "#"
 
+
 HowTo: Mode
 ===========
 
@@ -55,6 +56,7 @@ A few examples:
 	[multiLang]
 	loadList[] = 'area/base/text/english/person.ini'
 	loadList[] = `common/text/english/color.ini`
+
 
 HowTo: Site-Mode
 ================

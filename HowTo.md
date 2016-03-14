@@ -1,5 +1,5 @@
-[MAP-Url]:      "#"
-[Config-Files]: "#"
+[MAP-Url]:      "#MAP-Url"
+[Config-Files]: "#Config-File"
 
 
 HowTo: Mode
@@ -25,7 +25,7 @@ You can redirect to URL, if the request failed. Add the following lines below to
 	; GIF
 	animation[err404-pipe] = '/notFound'
 
-Lang-File (not implemented)
+Lang-File
 ---------
 
 ### Auto-Loading

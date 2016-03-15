@@ -55,7 +55,7 @@ A few examples:
 
 	[multiLang]
 	loadList[] = 'area/base/text/english/person.ini'
-	loadList[] = 'common/text/english/color.ini'
+	loadList[] = 'common/text/%(lang)/color.ini'
 
 
 HowTo: Site-Mode

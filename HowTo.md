@@ -54,7 +54,7 @@ To load additionally Lang-Files, you can add the following lines into [Config-Fi
 A few examples:
 
 	[multiLang]
-	loadList[] = 'area/base/text/english/person.ini'
+	loadList[] = 'area/base/text/%(lang)/person.ini'
 	loadList[] = 'common/text/%(lang)/color.ini'
 
 

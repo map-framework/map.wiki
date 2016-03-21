@@ -96,6 +96,14 @@ How to create your first page __home__ in the area __base__.
 				# ...
 			}
 
+			/**
+			* @see    AbstractSitePage::checkExpectation
+			* @return array
+			*/
+			public function getExpectList() {
+				# ...
+			}
+
 		}
 	
 2. create StyleSheet (XSL): `area/base/app/view/site/home.xsl`

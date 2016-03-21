@@ -101,7 +101,7 @@ How to create your first page __home__ in the area __base__.
 			* @return array
 			*/
 			public function getExpectList() {
-				# ...
+				return array();
 			}
 
 		}

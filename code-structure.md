@@ -19,16 +19,16 @@ Methods Sequence
 | 7.  |            | `__isset`                 | fill            |
 | 8.  |            | `__unset`                 | fill            |
 | 9.  |            | `set*` `get*`             | fill           |
-| 11. |            | `*`                       | __class logic__ |
-| 12. |            | `__call`                  | class logic |
-| 13. |            | `__invoke`                | class logic |
-| 14. |            | `__sleep`                 | class logic |
-| 15. |            | `__wakeup`                | class logic |
-| 16. |            | `to*`                     | to          |
-| 17. |            | `__toString`              | to          |
-| 18. | static     | `*`                       | __class logic__ |
-| 19. | static     | `__callStatic`            | class logic |
-| 10. |            | `is*`                     | is & assert |
+| 10. |            | `*`                       | __class logic__ |
+| 11. |            | `__call`                  | class logic |
+| 12. |            | `__invoke`                | class logic |
+| 13. |            | `__sleep`                 | class logic |
+| 14. |            | `__wakeup`                | class logic |
+| 15. |            | `to*`                     | to          |
+| 16. |            | `__toString`              | to          |
+| 17. | static     | `*`                       | __class logic__ |
+| 18. | static     | `__callStatic`            | class logic |
+| 19. |            | `is*`                     | is & assert |
 | 20. |            | `assertIs*` `assertIsNot` | is & assert |
 | 21. | static     | `is*`                     | is & assert |
 | 22. | static     | `assertIs*` `assertIsNot` | is & assert |

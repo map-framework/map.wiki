@@ -10,29 +10,30 @@ Methods Sequence
 
 | Nr. | Attributes | Pattern                   | Comment     |
 |-----|------------|---------------------------|-------------|
-| 1.  | abstract   | `*`                       |             |
-| 2.  |            | `__construct`             |             |
-| 3.  |            | `__destruct`              |             |
-| 4.  |            | `__clone`                 |             |
-| 5.  |            | `set` `__set`             |             |
-| 6.  |            | `get` `__get`             |             |
-| 7.  |            | `__isset`                 |             |
-| 8.  |            | `__unset`                 |             |
-| 9.  |            | `set*` `get*`             |             |
-| 10. |            | `is*`                     |             |
-| 11. |            | `*`                       | class logic |
-| 12. |            | `__call`                  |             |
-| 13. |            | `__invoke`                |             |
-| 14. |            | `__sleep`                 |             |
-| 15. |            | `__wakeup`                |             |
-| 16. |            | `to*`                     |             |
-| 17. |            | `__toString`              |             |
-| 18. | static     | `*`                       | class logic |
-| 19. | static     | `__callStatic`            |             |
-| 20. |            | `assertIs*` `assertIsNot` | assert      |
-| 21. | static     | `assertIs*` `assertIsNot` | assert      |
-| 22. | static     | `__set_state`             | debug       |
-| 23. |            | `__debugInfo`             | debug       |
+| 1.  | abstract   | `*`                       | child            |
+| 2.  |            | `__construct`             | construct            |
+| 3.  |            | `__destruct`              | construct            |
+| 4.  |            | `__clone`                 | construct            |
+| 5.  |            | `set` `__set`             | fill            |
+| 6.  |            | `get` `__get`             | fill            |
+| 7.  |            | `__isset`                 | fill            |
+| 8.  |            | `__unset`                 | fill            |
+| 9.  |            | `set*` `get*`             | fill           |
+| 11. |            | `*`                       | __class logic__ |
+| 12. |            | `__call`                  | class logic |
+| 13. |            | `__invoke`                | class logic |
+| 14. |            | `__sleep`                 | class logic |
+| 15. |            | `__wakeup`                | class logic |
+| 16. |            | `to*`                     | to          |
+| 17. |            | `__toString`              | to          |
+| 18. | static     | `*`                       | __class logic__ |
+| 19. | static     | `__callStatic`            | class logic |
+| 10. |            | `is*`                     | is & assert |
+| 20. |            | `assertIs*` `assertIsNot` | is & assert |
+| 21. | static     | `is*`                     | is & assert |
+| 22. | static     | `assertIs*` `assertIsNot` | is & assert |
+| 23. | static     | `__set_state`             | debug       |
+| 24. |            | `__debugInfo`             | debug       |
 
 PhpStorm Code Style
 -------------------
